@@ -1,0 +1,15 @@
+# The proposed Cosmic Explorer located at the site of CE-B from arXiv:2307.10421
+# LIGO-T980044-10
+# https://dcc.ligo.org/LIGO-P1600143/public
+name = 'CE_B'
+power_spectral_density = PowerSpectralDensity(asd_file='ce_displacement/cosmic_explorer_ASD.txt')
+minimum_frequency = 10
+maximum_frequency = 2048
+length = 40
+latitude = 46
+longitude = -94
+elevation = 0
+xarm_azimuth = 200
+yarm_azimuth = 290
+xarm_tilt = -6.195e-4
+yarm_tilt = 1.25e-5
